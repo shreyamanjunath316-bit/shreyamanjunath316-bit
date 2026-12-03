@@ -1,4 +1,4 @@
-                                 SHREYA MANJUNATH
+
 # 💫 About Me:
 👩‍💻 About Me<br><br>🔭 Currently working on Python projects.<br>🤝 Open to collaboration and learning opportunities.<br>🌱 Learning Python, DSA, DBMS, SQL, and Operating Systems.<br>💬 Ask me about Python and SQL.<br>🎯 Actively looking for entry-level IT opportunities.<br>⚡ Passionate about coding and continuous learning.
 
